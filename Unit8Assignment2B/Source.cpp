@@ -17,7 +17,7 @@ T half(T argument)
 template <>
 int half<int>(int argument)
 {
-	return static_cast<int>(round(static_cast<double>(argument) / (2))); // this converts the argument value to a double so it can be divided by 2 and rounded without worrying about integer division. It performs rounding using the cmath function round, then static casts the now argument value that is a double back to an int so it can be returned by the function
+	return static_cast<int>(round(static_cast<double>(argument) / (2))); // explicitly used for int values. this converts the argument value to a double so it can be divided by 2 and rounded without worrying about integer division. It performs rounding using the cmath function round, then static casts the now argument value that is a double back to an int so it can be returned by the function
 }
 
 int main()
