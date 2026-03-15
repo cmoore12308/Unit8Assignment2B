@@ -9,7 +9,7 @@
 using namespace std;
 
 template <typename T>
-T half(T argument);
+T half(T argument)
 {
 	return (argument / 2);
 }
@@ -17,7 +17,7 @@ T half(T argument);
 template <>
 int half<int>(int argument)
 {
-	return static_cast<int>(round(static_cast<double>(value) / (2)));
+	return static_cast<int>(round(static_cast<double>(argument) / (2)));
 }
 
 int main()
